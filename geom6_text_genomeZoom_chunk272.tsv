@@ -1,0 +1,26 @@
+group	label	showSelected1
+1	Cluster 2: 121/3554 pixels shown, logFC -3.4 to 4.9, log10(p) 0.0 to 4.6	2
+1	Cluster 23: 1796/2375 pixels shown, logFC -3.4 to 5.2, log10(p) 0.0 to 4.8	23
+1	Cluster 26: 5/1713 pixels shown, logFC -4.3 to 3.1, log10(p) 0.0 to 2.2	26
+1	Cluster 67: 734/4325 pixels shown, logFC -3.6 to 5.8, log10(p) 0.0 to 7.1	67
+1	Cluster 107: 33/1407 pixels shown, logFC -2.9 to 5.0, log10(p) 0.0 to 4.5	107
+1	Cluster 114: 611/1380 pixels shown, logFC -2.1 to 5.2, log10(p) 0.0 to 4.7	114
+1	Cluster 658: 441/1385 pixels shown, logFC -3.6 to 4.5, log10(p) 0.0 to 3.2	658
+1	Cluster 822: 17/1450 pixels shown, logFC -3.9 to 4.9, log10(p) 0.0 to 3.8	822
+1	Cluster 1110: 130/439 pixels shown, logFC -3.6 to 3.5, log10(p) 0.0 to 2.9	1110
+1	Cluster 1348: 6/167 pixels shown, logFC 0.6 to 5.5, log10(p) 0.3 to 5.8	1348
+1	Cluster 1357: 151/236 pixels shown, logFC -2.9 to 4.1, log10(p) 0.0 to 2.4	1357
+1	Cluster 1713: 277/277 pixels shown, logFC -1.2 to 5.4, log10(p) 0.0 to 5.5	1713
+1	Cluster 1748: 85/85 pixels shown, logFC -0.2 to 4.3, log10(p) 0.1 to 2.9	1748
+1	Cluster 2148: 2/54 pixels shown, logFC -0.7 to 4.5, log10(p) 0.0 to 3.2	2148
+1	Cluster 2386: 64/64 pixels shown, logFC -3.2 to 3.1, log10(p) 0.0 to 1.5	2386
+1	Cluster 2387: 12/12 pixels shown, logFC -2.9 to -0.2, log10(p) 0.1 to 1.0	2387
+1	Cluster 2585: 55/55 pixels shown, logFC -2.6 to 4.3, log10(p) 0.0 to 2.8	2585
+1	Cluster 2966: 44/70 pixels shown, logFC -2.6 to 4.0, log10(p) 0.0 to 4.1	2966
+1	Cluster 3075: 206/754 pixels shown, logFC -3.8 to 5.0, log10(p) 0.0 to 4.7	3075
+1	Cluster 3773: 52/73 pixels shown, logFC -1.4 to 4.5, log10(p) 0.1 to 3.1	3773
+1	Cluster 4091: 10/16 pixels shown, logFC -3.2 to 0.7, log10(p) 0.0 to 1.2	4091
+1	Cluster 4209: 108/108 pixels shown, logFC -0.2 to 5.2, log10(p) 0.1 to 4.5	4209
+1	Cluster 4352: 41/91 pixels shown, logFC 0.8 to 4.7, log10(p) 0.4 to 4.6	4352
+1	Cluster 4354: 50/56 pixels shown, logFC 0.1 to 4.5, log10(p) 0.0 to 4.0	4354
+1	Cluster 4405: 15/15 pixels shown, logFC 1.8 to 5.0, log10(p) 0.6 to 4.3	4405
